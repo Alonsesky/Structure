@@ -1,0 +1,7 @@
+{
+  "name": "StructureAPP",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
